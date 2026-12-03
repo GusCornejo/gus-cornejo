@@ -29,9 +29,11 @@ import claudeImage from "../../public/Claude.png"
 import pythonImage from "../../public/Python.png"
 //badges
 import azureBadge from "../../public/AIEngineerBadge.svg"
+import githubCopilotBadge from "../../public/GitHubCopilotBadge.svg"
 import claudeArchitectBadge from "../../public/ClaudeArchitectBadge.svg"
 import claudeDeveloperBadge from "../../public/ClaudeDeveloperBadge.svg"
 import psm1Badge from "../../public/PSMIBadge.svg"
+import GitHubCopilot from "../../public/GitHubCopilot.png";
 
 
 export const phoneNumber = "407-624-8456";
@@ -47,7 +49,7 @@ export const Bio: string[] = [
   "Outside of work, I like to tinker with native iOS apps in SwiftUI as personal projects.",
 ];
 
-export const Badges = [azureBadge, psm1Badge, claudeDeveloperBadge, claudeArchitectBadge]
+export const Badges = [azureBadge, githubCopilotBadge, psm1Badge, claudeDeveloperBadge, claudeArchitectBadge]
 
 export const Skills: SkillModel[] = [
   {image:tsImage, title:"TypeScript"},
@@ -80,24 +82,34 @@ export const FunctionalSkills = [
 
 export const Certifications: CarouselModel[] = [
   {
-    id: 1, 
-    title: "Professional Scrum Master I", 
-    description: "", 
-    imageUrl: PSM1, 
-    link: "https://www.credly.com/badges/50074238-57dd-418e-8acf-a45bf8f08910"
+    id: 1,
+    title: "GitHub Copilot",
+    description: "",
+    imageUrl: GitHubCopilot,
+    link: "https://learn.microsoft.com/api/credentials/share/en-us/GusCornejo/D38FC267EF3A6428?sharingId=CD5FBAEF0692883B",
   },
   {
-    id: 2, 
-    title: "CodePath iOS Development", 
-    description: "", 
-    imageUrl: CodePath
+    id: 2,
+    title: "Professional Scrum Master I",
+    description: "",
+    imageUrl: PSM1,
+    link: "https://www.credly.com/badges/50074238-57dd-418e-8acf-a45bf8f08910",
+  },
+];
+
+export const Bootcamps: CarouselModel[] = [
+  {
+    id: 1,
+    title: "CodePath iOS Development",
+    description: "",
+    imageUrl: CodePath,
   },
   {
-    id: 3, 
-    title: "iOS & Swift - The Complete iOS App Development Bootcamp", 
-    description: "", 
-    imageUrl: iOS, 
-    link: "https://www.udemy.com/certificate/UC-178d9bda-caaa-4bef-8451-e6e03494f355/"
+    id: 2,
+    title: "iOS & Swift - The Complete iOS App Development Bootcamp",
+    description: "",
+    imageUrl: iOS,
+    link: "https://www.udemy.com/certificate/UC-178d9bda-caaa-4bef-8451-e6e03494f355/",
   },
 ];
 

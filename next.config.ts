@@ -1,6 +1,15 @@
 import type { NextConfig } from "next";
 
 const nextConfig: NextConfig = {
+  images: {
+    remotePatterns: [
+      {
+        protocol: "https",
+        hostname: "duolingo-stats-card.vercel.app",
+        pathname: "/api",
+      },
+    ],
+  },
   poweredByHeader: false,
   async headers() {
     return [

@@ -3,6 +3,7 @@ import Hero from "@/components/hero";
 import Carousel from "@/components/carousel/carousel";
 import {
   AnthropicCerts,
+  Bootcamps,
   Certifications,
   MicrosoftCerts,
 } from "@/helper/constants";
@@ -31,6 +32,11 @@ export default function EducationPage() {
         <Carousel
           slides={Certifications}
           title="Other Certifications"
+          options={{ loop: true }}
+        />
+        <Carousel
+          slides={Bootcamps}
+          title="Bootcamps"
           options={{ loop: true }}
         />
       </div>
