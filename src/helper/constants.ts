@@ -38,7 +38,7 @@ import GitHubCopilot from "../../public/GitHubCopilot.png";
 
 export const phoneNumber = "407-624-8456";
 export const email = "gus.cornejo@icloud.com";
-export const resumeURL = "https://www.icloud.com/iclouddrive/03cYr3NIFpj8LbwjrnqYp0EHA";
+export const resumeURL = "https://www.icloud.com/iclouddrive/054owQlRX2DQB3JyVlOJWKomQ";
 export const LinkedInURL = "https://linkedin.com/in/guscornejov";
 export const GitHubURL = "https://github.com/GusCornejo";
 export const MicrosoftLearnURL = "https://learn.microsoft.com/en-us/users/guscornejo/transcript/de6w2a2wnzoe0y5?tab=credentials-tab";
