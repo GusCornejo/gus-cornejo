@@ -5,7 +5,7 @@ import UniversalImage from "../../public/Universal.jpg";
 
 export const Capgemini: JobModel = {
   company: "Capgemini",
-  title: "Senior Software Engineer",
+  title: "Software Engineer",
   years: "Aug. 2022 - Present",
   location: "Columbia, SC",
   description: [
@@ -24,7 +24,7 @@ export const Capgemini: JobModel = {
     </>,
     <>
       Designed and deployed a custom-trained computer vision model in{" "}
-      <b>Microsoft Foundry</b>, automating users&apos; daily image capture and
+      <b>Azure AI Foundry</b>, automating users&apos; daily image capture and
       analysis tasks at over <b>5,000 uses per day</b> while aligning the
       architecture with client business goals.
     </>,
@@ -39,6 +39,11 @@ export const Capgemini: JobModel = {
       managed complex ETL workflows with <b>Data Factory</b>; implemented{" "}
       <b>Azure Key Vault</b> to maintain a zero-trust security posture for
       sensitive client data.
+    </>,
+    <>
+      Mentored <b>~20 new hires and developers</b> on <b>Azure</b>,{" "}
+      <b>React</b>, code reviews, and AI tooling, resulting in smoother
+      onboarding and faster familiarity with codebase.
     </>,
   ],
   imageUrl: CapImage,

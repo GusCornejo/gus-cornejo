@@ -31,7 +31,11 @@ export default function JobCard(props: JobCardProps) {
         {props.job.description.map((item, index) => (
           <li
             key={index}
-            className=" sm:w-[calc(50%-0.5rem)] xl:w-[calc(20%-0.75rem)] p-3 lg:p-5 text-sm lg:text-xl text-black bg-white rounded-lg border shadow"
+            className={`sm:w-[calc(50%-0.5rem)] p-3 lg:p-5 text-sm lg:text-xl text-black bg-white rounded-lg border shadow ${
+              props.job.description.length >= 6
+                ? "xl:w-[calc(33.333%-0.75rem)]"
+                : "xl:w-[calc(20%-0.75rem)]"
+            }`}
           >
             {item}
           </li>
