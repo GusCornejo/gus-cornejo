@@ -46,7 +46,7 @@ export const MicrosoftLearnURL = "https://learn.microsoft.com/en-us/users/guscor
 export const Bio: string[] = [
   "Hi, I’m Gustavo Cornejo, but most people just call me Gus 👋. I’m a Full-Stack Software Engineer with deep expertise in React and TypeScript, building fast, intuitive user interfaces backed by robust ASP.NET services and enterprise Azure architecture.",
   "I build end-to-end — from the data layer to a polished UI — and use agentic development with Claude Code to ship faster and raise code quality. I’m a collaborative problem-solver who turns complex data into seamless user experiences.",
-  "Outside of work, I like to tinker with native iOS apps in SwiftUI as personal projects.",
+  "Outside of work, I like to create webpages and tinker with native iOS apps in SwiftUI as personal projects.",
 ];
 
 export const Badges = [azureBadge, githubCopilotBadge, psm1Badge, claudeDeveloperBadge, claudeArchitectBadge]
