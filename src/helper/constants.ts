@@ -38,14 +38,14 @@ import GitHubCopilot from "../../public/GitHubCopilot.png";
 
 export const phoneNumber = "407-624-8456";
 export const email = "gus.cornejo@icloud.com";
-export const resumeURL = "https://www.icloud.com/iclouddrive/054owQlRX2DQB3JyVlOJWKomQ";
+export const resumeURL = "https://www.icloud.com/iclouddrive/040_g8Oi6wetBG4coanwYSfQQ";
 export const LinkedInURL = "https://linkedin.com/in/guscornejov";
 export const GitHubURL = "https://github.com/GusCornejo";
 export const MicrosoftLearnURL = "https://learn.microsoft.com/en-us/users/guscornejo/transcript/de6w2a2wnzoe0y5?tab=credentials-tab";
 
 export const Bio: string[] = [
   "Hi, I’m Gustavo Cornejo, but most people just call me Gus 👋. I’m a Full-Stack Software Engineer with deep expertise in React and TypeScript, building fast, intuitive user interfaces backed by robust ASP.NET services and enterprise Azure architecture.",
-  "I build end-to-end — from the data layer to a polished UI — and use agentic development with Claude Code to ship faster and raise code quality. I’m a collaborative problem-solver who turns complex data into seamless user experiences.",
+  "I build end-to-end from the data layer to a polished UI and use agentic development with Claude Code to ship faster and raise code quality. I’m a collaborative problem-solver who turns complex data into seamless user experiences.",
   "Outside of work, I like to create webpages and tinker with native iOS apps in SwiftUI as personal projects.",
 ];
 
